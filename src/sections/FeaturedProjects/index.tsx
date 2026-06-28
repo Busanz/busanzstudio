@@ -5,7 +5,10 @@ import ProjectCard from '@/components/ProjectCard';
 
 const FeaturedProjects = () => {
   return (
-    <section className="flex flex-col items-center px-6 py-12 w-full mx-auto">
+    <section
+      data-section="featuredProjects"
+      className="flex flex-col items-center px-6 py-12 w-full mx-auto"
+    >
       <div>
         <SectionHeader
           title="Featured projects"
@@ -18,5 +21,7 @@ const FeaturedProjects = () => {
     </section>
   );
 };
+
+FeaturedProjects.displayName = 'FeaturedProjects';
 
 export default FeaturedProjects;

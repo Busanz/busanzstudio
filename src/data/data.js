@@ -2,12 +2,19 @@ import project1 from '@@/FeaturedImages/plan-b.png';
 import project2 from '@@/FeaturedImages/plan-b.png';
 import project3 from '@@/FeaturedImages/plan-b.png';
 
+// export const navLinks = [
+//   { name: 'Featured', href: '/featured', scrollTo: 'featuredProjects' },
+//   { name: 'Projects', href: '/projects', scrollTo: 'projects' },
+//   { name: 'About', href: '/about', scrollTo: 'about' },
+//   { name: 'Resume', href: '/resume', scrollTo: 'resume' },
+//   { name: 'Contact', href: '/contact', scrollTo: 'contact' },
+// ];
 export const navLinks = [
-  { name: 'Home', href: '/' },
-  { name: 'About', href: '/about' },
-  { name: 'Projects', href: '/projects' },
-  { name: 'Resume', href: '/resume' },
-  { name: 'Contact', href: '/contact' },
+  { name: 'Featured', section: 'featuredProjects' },
+  { name: 'Projects', section: 'projects' },
+  { name: 'About', section: 'about' },
+  { name: 'Resume', section: 'resume' },
+  { name: 'Contact', section: 'contact' },
 ];
 
 export const howIWorkData = {

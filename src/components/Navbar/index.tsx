@@ -12,7 +12,7 @@ const Navbar = () => {
 
   useEffect(() => {
     const getScreenSize = () => {
-      if (window.innerWidth <= 850) {
+      if (window.innerWidth <= 950) {
         setIsMobile(true);
       } else {
         setIsMobile(false);
@@ -20,12 +20,12 @@ const Navbar = () => {
     };
     window.addEventListener('resize', getScreenSize);
     getScreenSize();
-    return () => window.addEventListener('resize', getScreenSize);
+    return () => window.removeEventListener('resize', getScreenSize);
   }, []);
 
   return (
-    <header className="relative flex w-full py-2 px-0 sm:px-2 md:px-8 lg:px-24 items-center justify-between">
-      <Logo />
+    <header className="relative flex w-full py-2 px-0 sm:px-2 md:px-8 lg:px-10 xl:px-24 items-center justify-between">
+      <Logo isMobile={isMobile} />
 
       <div className="flex justify-between w-fit">
         {isMobile ? (

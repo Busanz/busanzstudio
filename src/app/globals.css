@@ -6,6 +6,11 @@
 }
 @theme {
   --color-accent: #ef7f00;
+  --color-dark: #030712;
+  --color-light: #e5e5e5;
+  --height-screen-minus-header-lg: calc(100dvh - 60px);
+  --height-screen-minus-header-md: calc(100vh - 320px);
+  --height-screen-minus-header-sm: calc(100vh - 400px);
 }
 html {
   scroll-behavior: smooth;
