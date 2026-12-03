@@ -2,7 +2,7 @@
 
 Personal portfolio website of **Buddhi Sandaruwan**, a web developer with an HCI background. It presents my featured projects, background, resume, and a contact form, and is built to be fast, responsive, and accessible.
 
-**Live site:** [https://busanzstudio-com.vercel.app/](https://busanzstudio-com.vercel.app/)
+**Live site:** [https://busanzstudio.vercel.app/](https://busanzstudio.vercel.app/)
 
 ![Portfolio preview](./public/preview.png)
 

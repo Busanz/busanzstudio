@@ -9,6 +9,7 @@ import {
   buttonFadeUpAnimation,
 } from '@/utils/animation';
 import { scrollToSection } from '@/utils/scroll-to-section';
+import heroImage from '@/assets/img/hero-section/photo_portfolio_bw.png';
 
 const HeroSection = () => {
   return (
@@ -19,7 +20,7 @@ const HeroSection = () => {
           className="w-full lg:w-[42%] flex justify-center mt-1 lg:mt-0"
         >
           <Image
-            src="/hero_section/photo_portfolio_bw.png"
+            src={heroImage}
             alt="Portrait of Buddhi"
             width={1800}
             height={2016}
