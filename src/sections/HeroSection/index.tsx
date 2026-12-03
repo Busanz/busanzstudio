@@ -9,7 +9,7 @@ import {
   buttonFadeUpAnimation,
 } from '@/utils/animation';
 import { scrollToSection } from '@/utils/scroll-to-section';
-import heroImage from '@/assets/img/hero-section/photo_portfolio_bw.png';
+import heroImage from '@/assets/img/hero-section/photo_portfolio_bw.webp';
 
 const HeroSection = () => {
   return (
@@ -24,7 +24,7 @@ const HeroSection = () => {
             alt="Portrait of Buddhi"
             width={1800}
             height={2016}
-            priority
+            loading="eager"
             className="w-full h-auto max-w-md lg:max-w-none"
           />
         </motion.div>

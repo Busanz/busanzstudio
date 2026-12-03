@@ -1,6 +1,11 @@
 import { StaticImageData } from 'next/image';
 import type { ComponentType } from 'react';
 
+export type NavLink = {
+  name: string;
+  section: string;
+};
+
 export type FeaturedProject = {
   id: number;
   title: string;
@@ -10,6 +15,11 @@ export type FeaturedProject = {
   tags: string[];
   liveUrl?: string;
   repoUrl?: string;
+};
+export type HowIWorkItem = {
+  title: string;
+  subtitle: string;
+  description: string;
 };
 
 export type EducationItem = {

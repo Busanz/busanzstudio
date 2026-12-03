@@ -13,6 +13,8 @@ import {
   getFieldErrors,
   type FieldErrors,
 } from '@/utils/contactSchema';
+import Link from 'next/link';
+import { socialLinks } from '@/data/about-me-section-data';
 
 type Status = 'idle' | 'sending' | 'success' | 'error';
 
@@ -97,18 +99,38 @@ const ContactSection = () => {
   return (
     <section
       data-section="contact"
-      className="flex flex-col items-center px-3 md:px-6 py-12 w-full justify-center"
+      className="flex flex-col items-center px-3 md:px-6 py-12 md:py-30 w-full justify-center"
     >
-      <div className="w-full max-w-2xl">
-        <SectionHeader
-          title="Contact"
-          description="Open to web development roles and new projects. Send me a message, or connect with me on GitHub and LinkedIn"
-        />
+      <div className="flex flex-col md:flex-row w-full gap-10 lg:gap-30 justify-center">
+        <div className="flex flex-col w-full max-w-120">
+          <SectionHeader
+            title="Let's start the conversation..!"
+            description="Open to web development roles and new projects. Send me a message, or connect with me on GitHub and LinkedIn"
+          />
+          <div className="-mt-6">
+            <ul className="flex gap-3" aria-label="Social links">
+              {socialLinks.map(({ label, href, icon: Icon }) => (
+                <li key={label}>
+                  <Link
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-full border border-accent px-3 py-1 text-accent cursor-pointer font-light"
+                  >
+                    <Icon />
+                    {label}
+                    <span className="sr-only">(opens in a new tab)</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
 
         <motion.form
           onSubmit={handleSubmit}
           noValidate
-          className="relative flex max-w-2xl flex-col gap-6 mb-10"
+          className="relative flex flex-col w-full max-w-150 gap-6 mb-10"
         >
           <Field id="name" label="Name" error={errors.name}>
             <input

@@ -10,7 +10,10 @@ import { useEffect, useState } from 'react';
 
 const Navbar = () => {
   const [isMobile, setIsMobile] = useState<boolean>(false);
-  const { hidden, scrolled, reveal } = useHideOnScroll();
+  const [menuOpen, setMenuOpen] = useState(false);
+  const { hidden, scrolled, reveal } = useHideOnScroll(menuOpen);
+
+  const isHidden = hidden && !menuOpen;
 
   useEffect(() => {
     const getScreenSize = () => {
@@ -29,7 +32,7 @@ const Navbar = () => {
     <header
       onFocusCapture={reveal}
       className={`sticky z-50 flex w-full items-center justify-between py-2 px-0 sm:px-2 md:px-8 lg:px-10 xl:px-24 transition-[top,background-color] duration-300 ${
-        hidden ? '-top-32' : 'top-0'
+        isHidden ? '-top-32' : 'top-0'
       } ${scrolled ? 'bg-[#0c0b24]' : 'bg-transparent'}`}
     >
       <div className="relative z-50">
@@ -38,7 +41,7 @@ const Navbar = () => {
 
       <div className="flex justify-between w-fit">
         <div className="md:hidden">
-          <MobileNav />
+          <MobileNav isOpen={menuOpen} onOpenChange={setMenuOpen} />
         </div>
         <div className="hidden md:block">
           <Navlinks />

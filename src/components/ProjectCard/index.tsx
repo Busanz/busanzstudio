@@ -36,7 +36,7 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
           <p className="text-lg tracking-wide text-gray-400 ">{role}</p>
         </div>
 
-        <h3 className="text-xl md:text-2xl lg:text-3xl font-light">{title}</h3>
+        <h1 className="text-xl md:text-2xl lg:text-3xl font-light">{title}</h1>
 
         <p className="text-light leading-relaxed">{description}</p>
 

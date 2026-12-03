@@ -19,9 +19,9 @@ const fadeInView = {
 };
 
 const SubHeading = ({ children }: { children: React.ReactNode }) => (
-  <h3 className="text-xl md:text-2xl font-light mb-8 text-heading">
+  <h2 className="text-xl md:text-2xl font-light mb-8 text-heading">
     {children}
-  </h3>
+  </h2>
 );
 
 const ResumeSection = () => {
@@ -46,9 +46,9 @@ const ResumeSection = () => {
                   className="absolute -left-1.25 top-2.5 size-2.5 rounded-full bg-accent"
                 />
                 <p className="text-sm text-gray-500">{job.period}</p>
-                <h4 className="text-lg text-accent tracking-wide">
+                <h3 className="text-lg text-accent tracking-wide">
                   {job.role}
-                </h4>
+                </h3>
                 {(job.company || job.location) && (
                   <p className="text-foreground font-light">
                     {[job.company, job.location].filter(Boolean).join(', ')}
@@ -79,9 +79,9 @@ const ResumeSection = () => {
                 key={group.category}
                 className="p-4 border-[0.5px] rounded-xl"
               >
-                <h4 className="text-lg text-accent tracking-wide mb-8">
+                <h3 className="text-lg text-accent tracking-wide mb-8">
                   {group.category}
-                </h4>
+                </h3>
                 <ul className="flex flex-wrap gap-2">
                   {group.items.map(({ name, icon: Icon, iconColor }) => (
                     <li
@@ -112,9 +112,9 @@ const ResumeSection = () => {
                 className="flex flex-col gap-3 border-[0.5px] p-4 rounded-xl"
               >
                 <div>
-                  <h4 className="text-lg text-accent tracking-wide">
+                  <h3 className="text-lg text-accent tracking-wide">
                     {item.title}
-                  </h4>
+                  </h3>
                   <p className="text-sm text-gray-500">{item.context}</p>
                 </div>
                 <p className="text-gray-500 leading-relaxed">

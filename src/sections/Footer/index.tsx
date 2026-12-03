@@ -16,7 +16,7 @@ const Footer = () => {
                 <button
                   type="button"
                   onClick={() => scrollToSection(section)}
-                  className="cursor-pointer font-medium text-base md:text-lg text-dark"
+                  className="cursor-pointer font-bold text-base md:text-lg text-dark"
                 >
                   {name}
                 </button>
@@ -32,7 +32,7 @@ const Footer = () => {
                 href={href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-dark px-3 py-1 text-dark transition-colors hover:bg-accent/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                className="inline-flex items-center gap-2 rounded-full border border-dark px-3 py-1 text-dark cursor-pointer font-bold"
               >
                 <Icon />
                 {label}
@@ -43,7 +43,7 @@ const Footer = () => {
         </ul>
       </div>
 
-      <p className="mt-20 text-center text-[0.8rem] text-gray-500">
+      <p className="mt-20 text-center text-sm text-gray-900">
         &copy; {year} Buddhi De Silva. All rights reserved.
       </p>
     </footer>

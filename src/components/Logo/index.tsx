@@ -1,5 +1,4 @@
 import { Yaldevi } from 'next/font/google';
-import Link from 'next/link';
 
 type LogoProps = {
   isMobile: boolean;
@@ -11,9 +10,12 @@ const yaldevi = Yaldevi({
 });
 
 const Logo = ({ isMobile }: LogoProps) => {
+  const handleClick = () => {
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+  };
   return (
-    <Link
-      href="/"
+    <button
+      onClick={handleClick}
       className={`flex w-fit justify-center items-center ${yaldevi.className} text-2xl px-4 py-1 font-thin cursor-pointer`}
     >
       bu<span className="text-accent font-thin">sanz</span>
@@ -23,7 +25,7 @@ const Logo = ({ isMobile }: LogoProps) => {
           <span className="text-xl">බුසන්ස්</span>
         </>
       )}
-    </Link>
+    </button>
   );
 };
 export default Logo;

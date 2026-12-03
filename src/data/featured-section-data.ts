@@ -1,11 +1,12 @@
-import yehego from '@/assets/img/featured-projects/yehego.png';
-import readIt from '@/assets/img/featured-projects/read-it-forum.png';
-import hssScouterna from '@/assets/img/featured-projects/hss-scouterna.png';
-import bilgruppen from '@/assets/img/featured-projects/bilgruppen.png';
-import planb from '@/assets/img/featured-projects/plan-b.png';
-import clMotorsport from '@/assets/img/featured-projects/cl-motorsport.png';
+import yehego from '@/assets/img/featured-projects/yehego.webp';
+import readIt from '@/assets/img/featured-projects/read-it-forum.webp';
+import hssScouterna from '@/assets/img/featured-projects/hss-scouterna.webp';
+import bilgruppen from '@/assets/img/featured-projects/bilgruppen.webp';
+import planb from '@/assets/img/featured-projects/plan-b.webp';
+import clMotorsport from '@/assets/img/featured-projects/cl-motorsport.webp';
+import { FeaturedProject } from '@/utils/types';
 
-export const featuredProjects = [
+export const featuredProjects: FeaturedProject[] = [
   {
     id: 1,
     title: 'Yehego',
