@@ -1,10 +1,14 @@
 'use client';
 
 import Navbar from '@/components/Navbar';
+import AboutSection from '@/sections/AboutSection';
+import ContactSection from '@/sections/ContactSection';
 import FeaturedProjects from '@/sections/FeaturedProjects';
+import Footer from '@/sections/Footer';
 import HeroSection from '@/sections/HeroSection';
 
-// import HowIWork from '@/sections/HowIWork';
+import HowIWork from '@/sections/HowIWork';
+import ResumeSection from '@/sections/ResumeSection';
 
 export default function Home() {
   return (
@@ -12,7 +16,11 @@ export default function Home() {
       <Navbar />
       <HeroSection />
       <FeaturedProjects />
-      {/* <HowIWork /> */}
+      <HowIWork />
+      <AboutSection />
+      <ResumeSection />
+      <ContactSection />
+      <Footer />
     </main>
   );
 }

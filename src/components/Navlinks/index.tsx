@@ -1,5 +1,5 @@
-import { navLinks } from '@/data/data';
-import { scrollToSection } from '@/utils/scroll';
+import { navLinks } from '@/data/navlink-data';
+import { scrollToSection } from '@/utils/scroll-to-section';
 
 const Navlinks = () => {
   return (

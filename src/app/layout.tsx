@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { Manrope, Poppins } from 'next/font/google';
 import './globals.css';
+import ScrollToTopOnLoad from '@/utils/scroll-to-top-on-load';
 
 const manrope = Manrope({
   variable: '--font-manrope',
@@ -29,7 +30,10 @@ export default function RootLayout({
       lang="en"
       className={`${manrope.variable} ${poppins.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <ScrollToTopOnLoad />
+        {children}
+      </body>
     </html>
   );
 }

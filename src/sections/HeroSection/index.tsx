@@ -6,8 +6,9 @@ import {
   imageFadeUpAnimation,
   headerFadeUpAnimation,
   textFadeUpAnimation,
+  buttonFadeUpAnimation,
 } from '@/utils/animation';
-import { scrollToSection } from '@/utils/scroll';
+import { scrollToSection } from '@/utils/scroll-to-section';
 
 const HeroSection = () => {
   return (
@@ -30,25 +31,27 @@ const HeroSection = () => {
         <div className="w-full lg:w-[58%] flex flex-col justify-start lg:justify-center items-center lg:items-start px-6 lg:px-12 my-10 lg:mt-0">
           <motion.h1
             {...headerFadeUpAnimation}
-            className="text-2xl sm:text-3xl md:text-4xl lg:text-4xl xl:text-5xl font-light text-center lg:text-left"
+            className="text-2xl sm:text-3xl md:text-4xl lg:text-4xl xl:text-4xl font-light text-center lg:text-left"
           >
-            Designing seamless digital experiences
+            Solving real problems, building working products
           </motion.h1>
 
           <motion.p
             {...textFadeUpAnimation}
             className="text-foreground text-base md:text-lg/relaxed lg:text-xl/relaxed font-extralight max-w-xl pt-6 tracking-wide text-center lg:text-left"
           >
-            UI/UX Designer and Frontend Developer specializing in modern,
-            user-centered products.
+            Fullstack web developer and UI/UX Designer building fast, accessible
+            applications with React, Vue, Next.js, TypeScript, Node.js, and
+            PostgreSQL, plus AI-powered agentic workflows.
           </motion.p>
-          <button
+          <motion.button
+            {...buttonFadeUpAnimation}
             type="button"
             className="px-7 py-2 border-accent border rounded-full mt-8 lg:mt-15 text-lg/relaxed lg:text-xl/relaxed text-accent cursor-pointer hover:bg-accent/15"
             onClick={() => scrollToSection('featuredProjects')}
           >
             Featured projects
-          </button>
+          </motion.button>
         </div>
       </div>
     </section>

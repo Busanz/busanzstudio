@@ -1,9 +1,5 @@
-import { Racing_Sans_One } from 'next/font/google';
-
-const racingSansOne = Racing_Sans_One({
-  subsets: ['latin'],
-  weight: '400',
-});
+import { headerFadeUpInView, paragraphFadeUpInView } from '@/utils/animation';
+import { motion } from 'framer-motion';
 
 type Props = {
   title: string;
@@ -13,15 +9,19 @@ type Props = {
 const SectionHeader = ({ title = '', description = '' }: Props) => {
   return (
     <div className={`flex flex-col w-full items-start max-w-2xl mb-4 }`}>
-      <h1
-        className={`text-[2.4rem] font-light tracking-wide mb-10 text-accent ${racingSansOne.className}`}
+      <motion.h1
+        {...headerFadeUpInView}
+        className={`text-[1.5rem] md:text-[2rem] lg:text-[2.3rem] font-light tracking-wide mb-6 text-heading`}
       >
         {title}
-      </h1>
+      </motion.h1>
       {description && (
-        <p className="text-foreground text-lg font-light mb-12">
+        <motion.p
+          {...paragraphFadeUpInView}
+          className="text-foreground text-[1rem] md:text-lg font-light mb-12"
+        >
           {description}
-        </p>
+        </motion.p>
       )}
     </div>
   );

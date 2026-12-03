@@ -1,4 +1,4 @@
-import { featuredProjects } from '@/data/data';
+import { featuredProjects } from '@/data/featured-section-data';
 import SectionHeader from '@/components/SectionHeader';
 import { FeaturedProject } from '@/utils/types';
 import ProjectCard from '@/components/ProjectCard';
@@ -7,7 +7,7 @@ const FeaturedProjects = () => {
   return (
     <section
       data-section="featuredProjects"
-      className="flex flex-col items-center px-6 py-12 w-full mx-auto"
+      className="flex flex-col items-center px-2 md:px-6 pt-8 pb-4 md:py-12 w-full mx-auto"
     >
       <div>
         <SectionHeader
