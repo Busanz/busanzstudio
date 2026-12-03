@@ -24,7 +24,10 @@ const HeroSection = () => {
             alt="Portrait of Buddhi"
             width={1800}
             height={2016}
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 42vw, 540px"
+            quality={75}
             loading="eager"
+            fetchPriority="high"
             className="w-full h-auto max-w-md lg:max-w-none"
           />
         </motion.div>
