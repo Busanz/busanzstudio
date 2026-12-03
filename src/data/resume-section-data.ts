@@ -33,7 +33,7 @@ export const education: EducationItem[] = [
 export const experience: ExperienceItem[] = [
   {
     id: 1,
-    role: 'Freelance UI/UX Designer and Web Developer',
+    role: 'Freelance Web Developer and UI/UX Designer',
     location: 'Sweden',
     period: 'August 2022 - Present',
     points: [
